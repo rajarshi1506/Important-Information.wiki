@@ -1,6 +1,4 @@
 
-(Mutex vs semaphore( vs (synchronized vs thread pool)
-
 Mutex - type of semaphore allowing only one thread to access the block of code
 
 semaphore allows multiple threads depending on the input argument to access the block of code
