@@ -17,3 +17,6 @@ Synchronized vs lock
 
 Synchronized creates a lock for both read and write operations, so even if multiple threads are just trying to read a variable, they will be blocked, so it impacts performance. On the other hand, reentractreadwritelock allows two types of locks - read lock, which lets multiple threads to read at the same and write lock which blocks both read and write trill the lock is released.
 
+Atomic vs synchronized vs volatile
+
+Atomic can be applied on variables that need to be thread safe. The jvm manages the thread safety of these variables internally in the same way as using synchronized keyword. Volatile is not thread safe as there is no lock, so synchronization needs to be added with volatile (double lock checking) to achieve thread safety. Atomic variables can ne used instead, so that we dont have to explicitly declare synchronization for thread safety.
