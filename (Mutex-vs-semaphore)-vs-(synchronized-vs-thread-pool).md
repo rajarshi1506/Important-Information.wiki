@@ -20,3 +20,5 @@ Synchronized creates a lock for both read and write operations, so even if multi
 Atomic vs synchronized vs volatile
 
 Atomic can be applied on variables that need to be thread safe. The jvm manages the thread safety of these variables internally in the same way as using synchronized keyword. Volatile is not thread safe as there is no lock, so synchronization needs to be added with volatile (double lock checking) to achieve thread safety. Atomic variables can ne used instead, so that we dont have to explicitly declare synchronization for thread safety.
+
+Every object in java has a monitor. Monitor works with mutex or lock and keeps a list of threads waiting for acquiring access to that object. By default, threads dont need to acquire lock to access class or instance variables. By using explicit synchronization or mutex, the monitor uses the lock to provide access to the thread.
